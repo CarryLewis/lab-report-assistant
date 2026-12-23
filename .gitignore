@@ -18,4 +18,8 @@ output/
 
 work/
 
+# Local calibration notes and the separate hosted-site scaffold.
+docs/internal/
+sites/labwise-private/
+
 dist/labwise-pilot.zip

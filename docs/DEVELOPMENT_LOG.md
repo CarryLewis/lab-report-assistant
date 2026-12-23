@@ -1,5 +1,15 @@
 # Development Decisions and Backlog
 
+## 2026-11-07 — Plan 1.4.2 single-user device handoff
+
+Recorded the selected scenario: one teacher switching computers or alternating between two computers. Added [scope](32_VERSION_1_4_2_PLAN.md), [protocol](33_WORKSPACE_HANDOFF_PROTOCOL.md), [implementation path](34_VERSION_1_4_2_IMPLEMENTATION_PLAN.md) and [test/release checklist](35_VERSION_1_4_2_TEST_AND_RELEASE.md). The plan covers persistent workspace identity, compatible v2 snapshots, restore-and-open in a separate process, branch detection, durable jobs and truthful folder/peer status. Existing global backend state and the analysis worker's missing cooperative stop are explicit implementation dependencies.
+
+Updated the brief, delivery charter, documentation index, channel policy and both READMEs so the older cross-device deferral has a clear scoped exception. Corrected stale README claims that releases were unpublished or local installers necessarily remained. 1.3.8 candidate fixes remain separate from the 1.4 handoff work.
+
+This is documentation work only: no feature implementation, VERSION change, data migration, installer build, tag or publication. Current Beta remains 1.4.1 and stable remains 1.3.7. Acceptance tasks are all pending; historical tests are evidence for the plan, not 1.4.2 results.
+
+Documentation validation checked 130 relative links across 11 new/updated Markdown files, seven requirements, fourteen development tasks and twelve acceptance cases. No runtime regression suite was rerun for this documentation-only change.
+
 ## 2026-10-26 — Simplify release interface copy
 
 Removed AI helper explanations from the active dashboard, upload forms, review sidebar, outline footer and help dialog. Review headings now use 报告概览 and 评阅建议; queue and processing labels use neutral, concise statuses. Removed repeated teacher-decision disclaimers and model names from report result metadata. Service settings retain functional model/key controls and connection states. Automatic processing, source data, grading decisions and exports are unchanged; historical snapshots and development documentation remain intact. JavaScript/Python syntax and active dashboard/review/settings rendering were checked with the isolated fictional fixture.

@@ -1,3 +1,9 @@
+## 2026-11-07 scope extension — single-user device handoff planning
+
+The user selected switching computers, or alternating between two computers, as the next 1.4 Beta use case. Plan 1.4.2 around saved full-workspace snapshots, persistent workspace identity, safe restore-and-open, pending jobs and branch warnings. This is an explicit scoped extension of the older cross-device deferral below; it does not authorize real-time multi-user merging, central hosting, institutional integration or automatic grade delivery.
+
+Planning documents are now recorded; these features are not implemented or released. Current Beta remains 1.4.1 and recommended stable remains 1.3.7. Follow [the 1.4.2 scope](docs/32_VERSION_1_4_2_PLAN.md), [handoff protocol](docs/33_WORKSPACE_HANDOFF_PROTOCOL.md), [implementation path](docs/34_VERSION_1_4_2_IMPLEMENTATION_PLAN.md) and [acceptance plan](docs/35_VERSION_1_4_2_TEST_AND_RELEASE.md). Keep the working database local; cloud-folder writes do not prove delivery to another device. Stable-line fixes remain separate under [release policy](docs/RELEASE_CHANNELS.md).
+
 ## 2026-10-28 scope extension — multi-genre writing review
 
 Labwise now extends the original lab-report workflow to academic essays, literature reviews, research proposals, research reports, case analyses, reflective writing and general writing. A writing profile supplies advisory focus, genre cautions and original wording references; the instructor’s actual assignment and rubric remain the grading authority. Preserve the profile and rubric snapshot on import. Do not require experiments, references or a fixed structure across all genres. Feedback follows the submitted language, with Chinese explanations. Existing evidence, instructor confirmation and export boundaries remain in force.

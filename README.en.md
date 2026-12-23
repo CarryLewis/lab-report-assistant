@@ -11,7 +11,9 @@
 
 1.4.1 is a pre-release and does not replace 1.3.7 as Latest. Folder snapshots are not real-time two-way merging; direct OneDrive account access and actual cloud round trips remain pending validation.
 
-Updates are maintained separately on [`release/1.3`](https://github.com/CarryLewis/lab-report-assistant/tree/release/1.3) and [`release/1.4`](https://github.com/CarryLewis/lab-report-assistant/tree/release/1.4). See the [release-line policy and comparison](docs/RELEASE_CHANNELS.md). Local test installers are also retained under `output/beta-1.4.1/`.
+Updates are maintained separately on [`release/1.3`](https://github.com/CarryLewis/lab-report-assistant/tree/release/1.3) and [`release/1.4`](https://github.com/CarryLewis/lab-report-assistant/tree/release/1.4). See the [release-line policy and comparison](docs/RELEASE_CHANNELS.md). Download installers from GitHub Releases; generated build directories are not distributed with the source.
+
+**1.4.2 Beta is planned, not implemented or released.** Its scope is one teacher alternating between two computers: workspace identity, saved handoff snapshots, opening the restored workspace, durable pending jobs and stale-copy/branch warnings. See the [scope, implementation path and acceptance documents](docs/32_VERSION_1_4_2_PLAN.md) (Chinese).
 
 ## Download the complete project
 
@@ -176,13 +178,13 @@ Instructors retain responsibility for scores and feedback. Turnitin, similarity 
 
 The immediate focus is a dependable individual-teacher workflow: parsing, evidence location, analysis recovery, item-by-item review, confirmation and export. Fixed fictional tests and authorized representative reports should strengthen regression coverage.
 
-The near-term delivery target is a downloadable application for individual teachers, with durable local storage, startup checks, backups and updates that preserve data. Citation, document-structure and figure charters guide later work on evidence chains, complex documents and scientific checks. Institutional identity, course permissions, LMS/Turnitin connections, cross-device synchronization and multi-reviewer calibration are deferred pending an explicit product decision.
+The near-term delivery target is a downloadable application for individual teachers, with durable local storage, startup checks, backups and updates that preserve data. Citation, document-structure and figure charters guide later work on evidence chains, complex documents and scientific checks. Single-user device handoff was selected for 1.4.2 planning on 7 November 2026. Real-time multi-user merging, institutional identity, course permissions, LMS/Turnitin connections and multi-reviewer calibration remain deferred.
 
 Evaluation should cover evidence accuracy, unsupported suggestions, rubric alignment, reasons for major edits or rejections, comprehension and evidence-search time, and feedback usefulness. Acceptance rate is only a behavioral signal. Retrieval augmentation or specialized models should be evaluated after stable annotations and evaluation sets exist; the project has no completed trained automatic-grading model.
 
 ## macOS trial application
 
-Local Apple Silicon trial builds have been produced using the scripts in `packaging/`. Generated DMG/ZIP files live in `output/installers/` on the build machine and are not published as GitHub Releases. The app bundles Python; installed data is stored separately under the user application-support directory. Source-mode data is not moved automatically.
+Apple Silicon trial DMG/ZIP packages are available from GitHub Releases; select stable or Beta at the top of this page. The scripts in `packaging/` generate builds under `output/`, which is not a guaranteed archive of retained installers. The app bundles Python; installed data is stored separately under the user application-support directory. Source-mode data is not moved automatically.
 
 Trial builds have no Developer ID signature or Apple notarization. Intel Macs and other operating systems have not been accepted. The 1.2.1 installation smoke checks are historical and do not certify a 1.3.6 installer. See [macOS installation and release notes](docs/23_MACOS_INSTALLATION_AND_RELEASE.md).
 

@@ -11,7 +11,9 @@
 
 1.4.1 是预发布，不替代 1.3.7 的 Latest 状态。网盘功能不是实时双向合并，OneDrive 账号直连及真实网盘异机往返仍待验收。
 
-后续分别在 [`release/1.3`](https://github.com/CarryLewis/lab-report-assistant/tree/release/1.3) 和 [`release/1.4`](https://github.com/CarryLewis/lab-report-assistant/tree/release/1.4) 维护。完整差异、资料隔离与发布规则见 [双版本维护说明](docs/RELEASE_CHANNELS.md)。测试安装包也保留于本地 `output/beta-1.4.1/`。
+后续分别在 [`release/1.3`](https://github.com/CarryLewis/lab-report-assistant/tree/release/1.3) 和 [`release/1.4`](https://github.com/CarryLewis/lab-report-assistant/tree/release/1.4) 维护。完整差异、资料隔离与发布规则见 [双版本维护说明](docs/RELEASE_CHANNELS.md)。安装包以 GitHub Releases 资产为准，生成目录不随源码交付。
+
+**下一版 1.4.2 Beta 正在规划，尚未开发或发布。** 重点为单人两台电脑轮流接续批改：工作区身份、保存并交接、直接打开恢复副本、待传任务与旧副本/分叉提醒。[查看范围、开发路径和验收文档](docs/32_VERSION_1_4_2_PLAN.md)。
 
 ## 下载完整项目
 
@@ -189,7 +191,7 @@ lab-report-assistant/
 
 ## 路线与质量目标
 
-2026-10-27 交付方向更新：近期以教师下载后在自己电脑上独立使用的应用为目标，优先完善安装启动、本机保存、备份恢复和保留数据的升级流程。Turnitin 同步与登录、LMS/学校 SSO、中央多人部署及跨设备自动同步暂缓，需新的产品决定后再安排。参见[本机应用交付纲领](docs/21_LOCAL_APP_DELIVERY.md)。
+2026-10-27 交付方向更新：以教师下载后在自己电脑上独立使用的应用为目标，优先完善安装启动、本机保存、备份恢复和保留数据的升级流程。2026-11-07 已将单人换机接续列入 1.4.2 规划；多人实时合并、Turnitin 同步与登录、LMS/学校 SSO 和中央多人部署继续暂缓。参见[本机应用交付纲领](docs/21_LOCAL_APP_DELIVERY.md)。
 
 近期重点是稳定个人教师闭环：解析、证据定位、分析失败恢复、逐条审核、确认和导出，并用固定虚构测试与经授权的代表性报告完善回归。
 
@@ -199,7 +201,7 @@ lab-report-assistant/
 
 ## macOS 本机试用安装
 
-当前工作区已生成 Apple Silicon 试用 DMG／ZIP，自带 Python 与运行依赖。把应用拖入应用程序目录后启动，安装版资料独立保存在用户应用支持目录，源码版原资料不自动搬迁。产物在 `output/installers/`，未上传为公开 Release。安装步骤、保留数据的更新方法和验证结果见[macOS 安装交付说明](docs/23_MACOS_INSTALLATION_AND_RELEASE.md)。
+已通过 GitHub Releases 交付 Apple Silicon 试用 DMG／ZIP，自带 Python 与运行依赖；请从本页顶部选择稳定版或 Beta。把应用拖入应用程序目录后启动，安装版资料独立保存在用户应用支持目录，源码版原资料不自动搬迁。`output/` 是开发时生成目录，不保证当前电脑仍保留安装包。安装步骤、保留数据的更新方法和历史验证结果见[macOS 安装交付说明](docs/23_MACOS_INSTALLATION_AND_RELEASE.md)。
 
 当前为临时本机代码签名，未完成 Developer ID 签名和 Apple 公证；Intel Mac 及其他系统版本尚未验收。自 1.3.7 起，macOS Apple Silicon 安装包内置完整 LibreOffice，Word 分页 PDF 无需另行安装组件。1.2.1 试用构建曾通过 9 类包内安装验收；该记录与当前源码的 103 项 Python、10 个 JavaScript 测试脚本属于不同版本的验证，不代表 1.3.6 安装包、真实 AI 或复杂作业已全面验收。
 
