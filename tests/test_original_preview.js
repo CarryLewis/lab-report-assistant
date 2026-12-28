@@ -5,6 +5,7 @@ function element(id){return elements[id]??=({id,hidden:false,children:[],dataset
 let calls=0,fail=false,pending=null,format='report.pdf';
 const context=vm.createContext({$:id=>elements[id],safeAction:fn=>fn,node:(tag,cls,text)=>Object.assign(element('tmp'+Math.random()),{textContent:text}),state:{report:{id:'report-a'}},window:{addEventListener:(type,fn)=>{listeners[type]=fn;}},location:{origin:'http://localhost'},URL:{createObjectURL:()=> 'blob:http://localhost/test',revokeObjectURL(){}},Blob,Uint8Array,atob,encodeURIComponent,api:async()=>{calls++;if(fail)throw Error('原件缺失');if(pending)return new Promise(resolve=>{pending=resolve;});return {filename:format,file:Buffer.from('%PDF-test').toString('base64')};}});
 const source=fs.readFileSync('teacher-live.js','utf8');context.uiT=(text,...values)=>typeof text==='string'?text:text.reduce((s,part,i)=>s+part+(i<values.length?values[i]:''),'');
+vm.runInContext(source.slice(source.indexOf('function refreshOutlineSourceMetadata'),source.indexOf('function renderMap')),context);
 vm.runInContext(source.slice(source.indexOf('let originalURL=null,'),source.indexOf('function renderWordCoverage')),context);
 (async()=>{
  assert.ok(!source.includes('showExtracted'));assert.ok(!fs.readFileSync('index.html','utf8').includes('id="showExtracted"'));

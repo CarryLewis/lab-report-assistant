@@ -1,5 +1,62 @@
 /* English interface catalogue. Keys are application-authored Chinese UI copy. */
 globalThis.LabwiseEnglish = {
+  /* BEGIN NAVIGATION JOB TRANSLATIONS */
+  "中文大纲已排队生成，评分、批注和已确认反馈会保留。": "Chinese outline queued. Scores, annotations and confirmed feedback will be retained.",
+  "中文大纲排队中…": "Chinese outline queued…",
+  "正在生成中文大纲…": "Generating Chinese outline…",
+  "中文大纲等待分析服务连接": "Chinese outline waiting for an analysis connection",
+  "中文大纲有缺项，可重新生成": "Some Chinese outline entries are missing. Regenerate to retry.",
+  "中文大纲生成失败，可重试": "Chinese outline generation failed. You can retry.",
+  "中文大纲任务已取消": "Chinese outline task cancelled",
+  "重新生成中文大纲": "Regenerate Chinese outline",
+  /* END NAVIGATION JOB TRANSLATIONS */
+
+  /* BEGIN CHINESE SUMMARY TRANSLATIONS */
+  "正文中文概括：": "Chinese summaries for body paragraphs: ",
+  "中文概括覆盖完整：": "Chinese summary coverage complete: ",
+  "中文概括待补全：": "Chinese summaries pending: ",
+  "待概括段落：": "Paragraphs awaiting summaries: ",
+  "失效中文概括：": "Invalid Chinese summary: ",
+  "中文概括与段落作用是阅读辅助草稿，可点击核对原文；不改变原文主张或教师评分。": "Chinese summaries and paragraph roles are reading drafts. Select a paragraph to check its source; source claims and teacher grades are unchanged.",
+  "待补充中文概括": "Chinese summary pending",
+  "作用：": "Role: ",
+  "中文概括尚未生成，可点击阅读原文。": "Chinese summary is pending. Select to read the source.",
+  /* END CHINESE SUMMARY TRANSLATIONS */
+
+  /* BEGIN SOURCE OUTLINE TRANSLATIONS */
+  " 个原文章节 · ": " source sections · ",
+  " 个段落与对象 · ": " paragraphs and objects · ",
+  "原文定位完整：": "Source navigation complete: ",
+  "导航待核对：": "Navigation needs review: ",
+  "章节标题：": "Section headings: ",
+  "正文段落：": "Body paragraphs: ",
+  "参考文献条目：": "Reference entries: ",
+  "表格内段落：": "Paragraphs in tables: ",
+  "图注与表注：": "Figure and table captions: ",
+  "图形对象：": "Figure objects: ",
+  "遗漏段落：": "Missing paragraphs: ",
+  "遗漏标题：": "Missing headings: ",
+  "遗漏对象：": "Missing objects: ",
+  "重复定位：": "Duplicate anchors: ",
+  "失效定位：": "Invalid anchors: ",
+  "失效模型引用：": "Invalid model references: ",
+  "需 OCR 核对：": "OCR review needed: ",
+  " 个模型结构分组；保留原文章节名称。": " model structure groups; original section titles retained.",
+  "段落入口使用原文摘录。定位完整不代表论点、统计结果或评分已经核实。": "Paragraph links use source excerpts. Complete navigation does not verify claims, statistics or grades.",
+  "文章章节、段落与分论点": "Sections, paragraphs and claims",
+  "段落 ": "Paragraph ",
+  "文献 ": "Reference ",
+  "表格段落 ": "Table paragraph ",
+  "图表注 ": "Caption ",
+  "图形 ": "Figure ",
+  "表格 ": "Table ",
+  " 个段落": " paragraphs",
+  "原文段落：": "Source paragraph: ",
+  "结构分组": "Structure group",
+  "编辑导航标题": "Edit navigation title",
+  "没有匹配的章节、段落或分论点。": "No matching sections, paragraphs or claims.",
+  /* END SOURCE OUTLINE TRANSLATIONS */
+
   "测试工作区 · v1.4.1 Beta": "Test workspace · v1.4.1 Beta",
   "Labwise 1.4.1 测试版 · 批改工作台": "Labwise 1.4.1 Beta · Review workspace",
   "原始评价量表：": "Original evaluation scale: ",
@@ -840,5 +897,19 @@ globalThis.LabwiseEnglish = {
   "不要求披露敏感经历，不评价人格、情绪是否正确或经历真实性。": "Do not require disclosure of sensitive experiences or judge personality, the validity of feelings or authenticity of experiences.",
   "适用于短文、读书回应、说明文及日常文字作业。": "For short pieces, reading responses, explanatory texts and everyday writing assignments.",
   "不强制学术论文结构、参考文献或实验数据。": "Academic essay structure, references and experimental data are not mandatory.",
-  "仅在明确的任务要求适用时检查学术引用；保留作者意图与合适的个人风格。": "Check academic citations only when required by the task. Preserve the author's intent and appropriate personal style."
+  "仅在明确的任务要求适用时检查学术引用；保留作者意图与合适的个人风格。": "Check academic citations only when required by the task. Preserve the author's intent and appropriate personal style.",
+"待核对建议":"Suggestions awaiting verification",
+"以下候选未通过全文证据核验，未加入学生反馈。":"These candidates have not passed the full-text evidence check and are excluded from student feedback.",
+"全文核验暂不可用":"Full-text verification unavailable",
+"全文依据尚未确认":"Full-text support not verified",
+"缺少可定位依据":"No locatable supporting evidence",
+"图像依据需教师核对":"Image evidence requires teacher review",
+"未报告不能推定为未做到":"Not reported does not mean not performed",
+"建议含未获原文支持的数值":"The recommendation contains unsupported numbers",
+"缺失判断尚未核实":"The absence claim is unverified",
+"缺少全文检索依据":"Full-text search evidence is missing",
+"其他段落可能已有说明":"Relevant evidence may appear elsewhere",
+"图形范围尚未核验":"Visual coverage remains unverified",
+"判断类型待核对":"Claim type requires review",
+"全文证据核验依据":"Full-text verification evidence"
 };

@@ -1,0 +1,14 @@
+'use strict';
+const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict'),{execFileSync}=require('node:child_process');
+const report=JSON.parse(execFileSync(process.env.PYTHON||'python3',['tests/outline_regression_fixture.py'],{encoding:'utf8'}));
+const ctx=vm.createContext({window:{}}),src=fs.readFileSync('teacher-live.js','utf8');vm.runInContext(src.split('/* BEGIN DOCUMENT OUTLINE */')[1].split('/* END DOCUMENT OUTLINE */')[0],ctx);
+const {build,audit,markdown}=ctx.window.LabwiseOutline,before=JSON.stringify(report),tree=build(report);
+assert.equal(tree.sections,5);assert.equal(tree.coverage.state,'complete');assert.equal(tree.coverage.covered,106);assert.equal(tree.coverage.summaries.state,'complete');assert.equal(tree.coverage.summaries.covered,100);assert.equal(tree.coverage.summaries.body.covered,12);
+assert.equal(tree.coverage.categories.reference.total,11);assert.equal(tree.coverage.categories.table_cell.total,66);assert.equal(tree.coverage.categories.object.total,4);
+assert.ok(markdown(tree).includes('研究目的'));assert.equal(JSON.stringify(report),before);
+const missing=structuredClone(report);missing.navigation_analysis.paragraph_summaries.splice(0,1);const a=build(missing);assert.equal(a.coverage.state,'complete');assert.equal(a.coverage.summaries.total,100);assert.equal(a.coverage.summaries.covered,99);assert.equal(a.coverage.summaries.state,'partial');
+const damaged=structuredClone(tree);damaged.children.find(n=>n.title==='Method').children=[];assert.equal(audit(report,damaged).state,'partial');assert.equal(audit(report,damaged).summaries.total,100);
+const wrong=structuredClone(report);wrong.navigation_analysis.paragraph_summaries[0].quote+='invented';assert.equal(build(wrong).coverage.summaries.state,'partial');
+const failed=structuredClone(report);failed.navigation_analysis.paragraph_summaries[0].semantic_validation.state='failed';assert.equal(build(failed).coverage.summaries.state,'partial');
+assert.equal(JSON.stringify(report),before);
+console.log('106 source positions, 100 summaries, five sections, body/reference/table/object coverage, source evidence and teacher-state preservation regression passed.');
