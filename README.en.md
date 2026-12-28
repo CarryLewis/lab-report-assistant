@@ -15,6 +15,12 @@ Updates are maintained separately on [`release/1.3`](https://github.com/CarryLew
 
 **1.4.2 Beta is planned, not implemented or released.** Its scope is one teacher alternating between two computers: workspace identity, saved handoff snapshots, opening the restored workspace, durable pending jobs and stale-copy/branch warnings. See the [scope, implementation path and acceptance documents](docs/32_VERSION_1_4_2_PLAN.md) (Chinese).
 
+## Subsequent source work (2026-12-28)
+
+Implemented complete section navigation, Chinese paragraph summaries and section roles, source-linked evidence and completeness checks. New DOCX uploads generate outlines automatically; regeneration preserves instructor scores, annotations and confirmed feedback. New review candidates receive factual safeguards and a full-text evidence check, with unsupported candidates held for review.
+
+This consolidation targets the 1.4 source line through a separate branch. Public installers retain their existing contents; selective local stable-app patches have a separate validation scope. Rubric calibration awaits the corresponding materials, and 1.4.2 device handoff remains planned. See the [change inventory, verification and pending work](docs/43_PROJECT_CONSOLIDATION_2026_12_28.md) (Chinese).
+
 ## Download the complete project
 
 **[Download the complete project ZIP (latest main source)](https://github.com/CarryLewis/lab-report-assistant/archive/refs/heads/main.zip)**

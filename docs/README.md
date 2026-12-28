@@ -1,5 +1,7 @@
 # 项目支持文档
 
+- [2026-12-28 项目改动整合与当前状态](43_PROJECT_CONSOLIDATION_2026_12_28.md)：GitHub源码、公开发布、本机补丁、完整回归与待办的统一入口。
+
 **下一版规划：1.4.2 Beta，尚未开发或发布。** 用户已选择“单人换机或轮流在两台电脑继续批改”。按以下顺序阅读：
 
 - [32 · 1.4.2 范围与产品目标](32_VERSION_1_4_2_PLAN.md)：改什么、延后什么、已发现问题和版本边界。
@@ -10,6 +12,14 @@
 分线和发布状态以[版本维护说明](RELEASE_CHANNELS.md)为准；四份新文档中的接口、模块及验收均为计划，不是现有功能声明。
 
 - [AI 评阅开发档案](ai-review/README.md)记录后端规则、评分细则校准和图表评阅迭代。
+
+- [2026-12-27 新评阅建议事实保护与全文核验](42_REVIEW_FACTUAL_EVIDENCE_2026_12_27.md)：不补造实验事实、独立全文证据核验、待核对候选及既有批改记录保护；评分细则调试暂缓。
+
+- [2026-12-24 自动中文大纲与安全重新生成](38_AUTOMATIC_CHINESE_OUTLINE_2026_12_24.md)：上传自动生成、独立导航任务、失败保留与并发评阅保护，以及稳定安装版核验。
+
+- [2026-12-23 逐段中文概括与章节作用](37_CHINESE_PARAGRAPH_SUMMARIES_2026_12_23.md)：中文阅读草稿、持久化、原文绑定、独立覆盖检查与评阅记录保留。
+
+- [2026-12-23 文章导航完整性修复](36_OUTLINE_COVERAGE_FIX_2026_12_23.md)：章节、逐段入口、表格分组、完整性检查和现有草稿保留核验。
 
 - [2026-12-23 源码同步记录](SOURCE_SYNC_2026_12_23.md)：本地与 GitHub 差异、同步范围及验证限制。
 
@@ -89,3 +99,11 @@ Adopted DOCX-only submissions, automatic text/table/image inputs with source anc
 - [多文体写作批改（1.3.0）](24_MULTI_GENRE_WRITING.md)：文体模板、原创语料、版本快照及试用范围。
 
 - [Dual rubric processing: code and AI versions](25_DUAL_RUBRIC_PROCESSING.md)
+
+- [自动大纲引句空白对齐与记录值上下文](39_OUTLINE_QUOTE_AND_RECORD_CONTEXT_2026_12_25.md)：精确原文引句恢复、基于证据的表格记录解释与评阅保护。
+
+- [自动大纲作者推论归属与统计量保护](40_OUTLINE_ATTRIBUTION_AND_STATISTICS_2026_12_25.md)：明确作者声称、区分记录基线与SE，校验失败保留旧大纲和评阅记录。
+
+- [自动大纲失败项修复与原文取句](41_AUTOMATIC_OUTLINE_RECOVERY_2026_12_25.md)：程序统一归属与参考文献作用，按证据ID取原句，保留评分和评阅记录。
+
+- [自动大纲固定验收回归](../tests/OUTLINE_ACCEPTANCE_REGRESSION.md)：106个原文位置、100项说明的虚构完整结构用例，以及本机私有精确重放说明。

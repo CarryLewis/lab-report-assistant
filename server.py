@@ -166,7 +166,8 @@ class Handler(SimpleHTTPRequestHandler):
         if parsed.path == '/api/pilot/health':
             return self._json(200, {'application':'Labwise', 'version':version(),
                                     'release_channel':release_channel(), 'stable_version':stable_version(),
-                                    'instance_id':getattr(self.server,'instance_id',None), 'status':'ready'})
+                                    'instance_id':getattr(self.server,'instance_id',None), 'status':'ready',
+                                    'capabilities':['navigation-analysis.v1','outline-regeneration.v1','outline-quality.v1','outline-canonical.v1']})
         if parsed.path.startswith('/api/pilot/'):
             return self._pilot('GET', parsed.path)
         # Serve explicit public assets only. Never expose SQLite, keys or samples.

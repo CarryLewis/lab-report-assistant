@@ -46,6 +46,7 @@ def enqueue(connection, report, retry=False):
         connection.execute('UPDATE analysis_jobs SET state=?,run_id=?,updated=?,error=? WHERE report_id=?',(state,run_id,stamp,reason,report['id']))
     else:
         connection.execute('INSERT INTO analysis_jobs (report_id,state,run_id,created,updated,error) VALUES (?,?,?,?,?,?)',(report['id'],state,run_id,stamp,stamp,reason))
+    report['review_policy']='review-fulltext-v1'
     report['auto_analysis']={'state':state,'run_id':run_id,'updated':stamp,'error':reason}
     report.update(status='queued' if state=='queued' else 'waiting_key',error=reason)
     backend.persist(connection,report)
@@ -61,6 +62,8 @@ def resume_blocked(connection):
     for row in rows:
         report=backend.get_report(connection,row['report_id'])
         enqueue(connection,report,retry=True)
+    import navigation_jobs
+    navigation_jobs.resume_blocked(connection)
     _wake.set()
 
 
@@ -150,6 +153,9 @@ def start(tls):
             while True:
                 try:
                     if run_one(tls):
+                        continue
+                    import navigation_jobs
+                    if navigation_jobs.run_one(tls):
                         continue
                 except Exception:
                     # Leave durable state intact; recover at the next process start.
